@@ -34,4 +34,4 @@ Playerから、判定のタイミングで、まずは`clearUpdateCount`が呼�
 コンボの描写時、すなわちComboLayerが`Draw`を実行する時、`get`と`isUpdate`を使用して現在のコンボ数とアニメーション（コンボが増えたときに文字が跳ねる）を行う。
 
 # 参照
-jubeon::game::layer::ComboLayerクラス
+[jubeon::game::layer::ComboLayerクラス](https://github.com/PastFantasy1640/jubeon/wiki/jubeon::game::layer::ComboLayer%E3%82%AF%E3%83%A9%E3%82%B9%E3%80%80%E4%BB%95%E6%A7%98%E6%9B%B8)
