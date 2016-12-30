@@ -15,7 +15,7 @@ src/Game/Layer/ComboLayer.cpp
 jubeon::game::layer
 
 ## 継承クラス
-jubeon::graphics::LayerBase
+public jubeon::graphics::LayerBase
 
 ### Initメソッド
 使用するリソースのロード。恐らく0から9までの数字10個のみだとは思う。
