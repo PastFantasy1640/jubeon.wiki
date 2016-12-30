@@ -1,3 +1,8 @@
+# ファイル名
+src/Game/Combo.hpp
+
+src/Game/Combo.cpp
+
 # クラスの概要
 コンボ情報を管理するコンテナクラス。内容は至ってシンプル。ComboLayerはこのクラスの情報を基に描写する。
 
