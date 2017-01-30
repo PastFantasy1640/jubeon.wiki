@@ -17,9 +17,9 @@ jubeonはDxLibではなく、SFMLを使用しています。SFMLでテクスチ�
 あと、コンボ数字画像はできれば分割画像（0～9までが一つの画像に入っているもの）ではなく、**10個のデータとして一枚一枚あるもの**を用意してください。そのほうが簡単です。画像のファイル名はお任せしますが、assets/imagesフォルダの中に入れて、ほかの画像ファイルと名前のかぶりにくいものにしてください。
 
 ### 参考にするといいリンク先
-[SFMLを使った2Dゲーム開発/DXライブラリとの比較](http://qiita.com/nicolai_twi/items/48c57f33128285a4bb9d)
-[sf::Texture Class Reference](https://www.sfml-dev.org/documentation/2.4.1/classsf_1_1Texture.php)
-[Sprites and textures](http://www.sfml-dev.org/tutorials/2.4/graphics-sprite.php)
+* [SFMLを使った2Dゲーム開発/DXライブラリとの比較](http://qiita.com/nicolai_twi/items/48c57f33128285a4bb9d)
+* [sf::Texture Class Reference](https://www.sfml-dev.org/documentation/2.4.1/classsf_1_1Texture.php)
+* [Sprites and textures](http://www.sfml-dev.org/tutorials/2.4/graphics-sprite.php)
 
 うしろ二つは英語だけど頑張って読んでみて。読まなくてもコードと図を眺めればなんとなくわかってくるかと。
 
