@@ -25,6 +25,7 @@ jubeonはDxLibではなく、SFMLを使用しています。SFMLでテクスチ�
 
 # 継承元
 jubeon::graphics::LayerBaseクラス
+
 LayerBaseクラスについてはこちらを参照してください。
 
 ## 継承上の注意
