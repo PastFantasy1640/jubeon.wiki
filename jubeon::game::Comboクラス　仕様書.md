@@ -10,7 +10,7 @@ src/Game/Combo.cpp
 `jubeon::game`
 
 # インスタンスの管理
-Playerクラスに所持。プレイヤー依存として考える。
+Playerクラスにunique_ptrとして所持。プレイヤー依存として考える。
 `Player::initForPlay`メソッド、`Player::initForAuto`メソッドでインスタンスが生成され、リザルト後にコールされる`clearPlaydata`（未定）メソッドで解放される。インスタンスのgetメソッド(`Player::getCombo`)ではconst化されたポインタを返す。
 
 # メソッド
